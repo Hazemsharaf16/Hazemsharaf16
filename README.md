@@ -27,4 +27,4 @@ Delta University for Science and Technology, Artificial Intelligence, Cyber Secu
 
 ## Projects
 
-Coming soon.
+**[CloudTrace AI](https://github.com/islamSalem78/CloudTraceAI)** — Cloud DFIR platform for Huawei Cloud (ECS, RDS, ModelArts): cloud log forensics, PCAP and network analysis, live host threat detection, static malware analysis, and a tamper-evident chain of custody. Team project at the Huawei Academy, Delta University.
