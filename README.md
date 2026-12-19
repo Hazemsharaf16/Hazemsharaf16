@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hazem Sharaf
 
-<!--
-**Hazemsharaf16/Hazemsharaf16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI student, Cyber Security track, level 4, at Delta University for Science and Technology. Interested in offensive security and red teaming.
 
-Here are some ideas to get you started:
+### Currently learning
+- Cyber security fundamentals
+- Red teaming
+- Networking
+- Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Certificates
+- None listed yet
+
+### Projects
+- Coming soon
